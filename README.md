@@ -2,7 +2,7 @@
 
 Robotic Arm IoT example by user BLE and firebase realtime db.
 
-UI using joystick. Code for ESP32 in another repo
+UI using joystick. Open [here](https://github.com/sasmitadn/robotic_arm_esp32_sketch) for code ESP32
 
 ## Getting Started
 
